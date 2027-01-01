@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { background: #0f0f11; color: #f3ecee; }
+.serif { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; }
+.btn { @apply rounded-full bg-[#e8798e] px-5 py-2 font-medium text-[#0f0f11] hover:bg-[#f095a6] disabled:opacity-50; }
+.ghost { @apply rounded-full border border-white/15 px-4 py-1.5 text-sm hover:bg-white/10; }
+.field { @apply min-w-0 rounded-full border border-white/15 bg-transparent px-4 py-2 outline-none focus:border-[#e8798e]; }
+.float { position: absolute; bottom: 10%; font-size: 2.5rem; pointer-events: none; animation: up 3s ease-out forwards; }
+@keyframes up { to { transform: translateY(-55vh) scale(1.4); opacity: 0; } }
+body .glow { background: radial-gradient(ellipse at 50% -10%, #3a1825 0%, #0f0f11 60%); }
+.beat { animation: beat 1.6s ease-in-out infinite; }
+@keyframes beat { 15% { transform: scale(1.2); } 30% { transform: scale(1); } }
+input[type=range] { accent-color: #e8798e; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .beat { animation: none; } }
